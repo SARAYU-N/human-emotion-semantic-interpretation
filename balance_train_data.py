@@ -126,7 +126,7 @@ def balance_dataset(dataset_dir, output_dir):
         while generated < needed:
             img_path = images[img_idx % len(images)]
             base_name = os.path.splitext(os.path.basename(img_path))[0]
-            augment_and_save(img_path, dst_folder, base_name, n_augmented=1)
+            augment_and_save(img_path, dst_folder, f"{base_name}_{img_idx}", n_augmented=1)
             generated += 1
             img_idx += 1
  
